@@ -1,0 +1,46 @@
+/* Design System Variables */
+:root {
+  /* Color Palette - Premium Corporate Dark Theme */
+  --bg-primary: #030712;       /* Deepest Navy Gray */
+  --bg-secondary: #0b1329;     /* Rich Navy */
+  --bg-tertiary: #111d3d;      /* Lighter Navy for Cards */
+  --bg-card: #0b1329;
+  
+  --accent-color: #2563eb;     /* Electric Blue */
+  --accent-hover: #3b82f6;     /* Lighter Electric Blue */
+  --accent-glow: rgba(37, 99, 235, 0.2);
+  --accent-glow-strong: rgba(37, 99, 235, 0.4);
+  
+  --text-primary: #f8fafc;     /* Ice White */
+  --text-secondary: #cbd5e1;   /* Cool Gray */
+  --text-muted: #94a3b8;      /* Muted Slate */
+  
+  --border-color: #1e293b;     /* Dark Slate Border */
+  --border-hover: #334155;     /* Medium Slate Border */
+  --border-accent: #3b82f6;    /* Electric Blue Border */
+  
+  --success-color: #10b981;    /* Vibrant Green */
+  --error-color: #ef4444;      /* Vibrant Red */
+  
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-heading: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  /* Layout */
+  --max-width: 1200px;
+  --header-height: 80px;
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 20px;
+  
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.3), 0 1px 2px -1px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -4px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 20px rgba(37, 99, 235, 0.15);
+}
